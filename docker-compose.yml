@@ -1,0 +1,9 @@
+services:
+  zoo-bot:
+    build: .
+    env_file:
+      - .env
+    volumes:
+      - ./logs:/app/logs
+      - ./zoo_bot.sqlite3:/app/zoo_bot.sqlite3
+    restart: unless-stopped

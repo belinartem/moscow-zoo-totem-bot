@@ -1,0 +1,11 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+*.sqlite3
+logs/*.log
+generated_cards/
+.venv/
+venv/
+.idea/
+.vscode/
